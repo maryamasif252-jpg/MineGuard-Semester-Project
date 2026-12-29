@@ -23,5 +23,4 @@ g++ -std=c++11 MineGuard.cpp -o MineGuard
 ./MineGuard
 
 ## Authors
-- Mariam Asif (CMS ID: 601024)
-- Eshita Gelra (CMS ID: 621019)
+- Mariam Asif
